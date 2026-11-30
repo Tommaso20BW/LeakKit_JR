@@ -146,7 +146,7 @@ jobs:
             gh api \
               --paginate \
               "repos/${REPOSITORY}/actions/workflows/${WORKFLOW_ID}/runs?status=completed&per_page=100" \
-              --jq '.workflow_runs[].id'
+              --jq '.workflow_runs | ([.[] | select(.conclusion == "failure" or .conclusion == "timed_out")][:3] | map(.id)) as $tenuti | .[] | select(.id as $i | $tenuti | index($i) | not) | .id'
           )
 
           echo "Pulizia completata."
