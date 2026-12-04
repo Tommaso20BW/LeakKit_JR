@@ -513,16 +513,6 @@
         "image": "https://www.footyheadlines.com/static/img/social/fh/9604484186-5078e954665fcdc1.jpg",
         "handled_fingerprint": "cdce5a88d4929581eb8a0317841348f3bad68ded5fafca70b0b02af835b6128e"
       },
-      "https://www.footyheadlines.com/6638852897/juventus-27-28-away-kit-info-leaked-return-of-iconic-yellow-and-blue.html": {
-        "fingerprint": "1e288b26cf65cd1bd4d15d0170007daf23d595861f8247c9f3a537761b7eb475",
-        "content_fingerprint": "1e288b26cf65cd1bd4d15d0170007daf23d595861f8247c9f3a537761b7eb475",
-        "published": "2026-10-27T06:06:01+01:00",
-        "modified": "2026-10-27T06:06:01+01:00",
-        "title": "Juventus 27-28 Away Kit Info Leaked - Return of Iconic Yellow and Blue",
-        "description": "Update - Oct 27, 2026: Based on leaked information, designer JMFK has created a new prediction for Juventus' 2027-28 away kit.",
-        "image": "https://www.footyheadlines.com/static/img/post/2026/10/26/YpIIHeqDsm5tmqU/juventus-27-28-away-kit-info-leaked-return-of-iconic-yellow-and-blue.jpg",
-        "handled_fingerprint": "1e288b26cf65cd1bd4d15d0170007daf23d595861f8247c9f3a537761b7eb475"
-      },
       "https://www.footyheadlines.com/7599208711/exclusive-adidas-juventus-2027-icon-collection-leaked.html": {
         "fingerprint": "1a4fd348b8f05eaaaf7ff8eb904ebce5e125be453dfa479884d5ab2044022cff",
         "content_fingerprint": "1a4fd348b8f05eaaaf7ff8eb904ebce5e125be453dfa479884d5ab2044022cff",
@@ -662,6 +652,26 @@
         "description": "Adidas has been gradually unveiling its new 2027 pre-match jerseys for elite clubs.",
         "image": "https://www.footyheadlines.com/static/img/post/2026/12/01/kBYKCIzb1sfM7Ax/adidas-2027-pre-match-shirts-revealed.jpg",
         "handled_fingerprint": "b8960f9318f6a9de98be34095b9f771d96ead0205dc0b88e899533112ac6f147"
+      },
+      "https://www.footyheadlines.com/6638852897/juventus-27-28-away-kit-info-leaked-return-of-iconic-yellow-and-blue.html": {
+        "fingerprint": "f788a7b276d17c6a4a8c1c119aaa2a15bd794d1fc78a4e4c9d84c72777af34ca",
+        "content_fingerprint": "f788a7b276d17c6a4a8c1c119aaa2a15bd794d1fc78a4e4c9d84c72777af34ca",
+        "published": "2026-12-04T12:43:00+01:00",
+        "modified": "2026-12-04T12:43:14+01:00",
+        "title": "Juventus 27-28 Away Kit Design Leaked",
+        "description": "Update - Dec 4, 2026: Footy Headlines can leak the design of the Adidas Juventus 27-28 away kit, giving a much clearer picture of the club's return to yellow and blue.",
+        "image": "https://www.footyheadlines.com/static/img/post/2026/12/04/o31pcwC0O7RVmVk/juventus-27-28-away-kit-design-leaked.jpg",
+        "handled_fingerprint": "f788a7b276d17c6a4a8c1c119aaa2a15bd794d1fc78a4e4c9d84c72777af34ca"
+      },
+      "https://www.footyheadlines.com/6638852897/juventus-27-28-away-kit-design-leaked.html": {
+        "fingerprint": "f788a7b276d17c6a4a8c1c119aaa2a15bd794d1fc78a4e4c9d84c72777af34ca",
+        "content_fingerprint": "f788a7b276d17c6a4a8c1c119aaa2a15bd794d1fc78a4e4c9d84c72777af34ca",
+        "published": "2026-12-04T12:43:00+01:00",
+        "modified": "2026-12-04T12:43:14+01:00",
+        "title": "Juventus 27-28 Away Kit Design Leaked",
+        "description": "Update - Dec 4, 2026: Footy Headlines can leak the design of the Adidas Juventus 27-28 away kit, giving a much clearer picture of the club's return to yellow and blue.",
+        "image": "https://www.footyheadlines.com/static/img/post/2026/12/04/o31pcwC0O7RVmVk/juventus-27-28-away-kit-design-leaked.jpg",
+        "handled_fingerprint": "f788a7b276d17c6a4a8c1c119aaa2a15bd794d1fc78a4e4c9d84c72777af34ca"
       }
     }
   }
